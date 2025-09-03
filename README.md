@@ -1,4 +1,4 @@
-# 🧠 Repositório de Estudos - Curso Profissionalizante Engenheiro Front-End (EBAC)
+# 🧠 Repositório de Estudos - Curso Profissionalizante Engenheiro Front-End da EBAC
 
 Este repositório foi criado com o objetivo de apresentar a organização que reúne todos os meus exercícios desenvolvidos durante o curso de **Engenheiro Front-End** da [EBAC](https://ebaconline.com.br/).
 
